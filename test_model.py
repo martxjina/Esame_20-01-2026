@@ -1,4 +1,4 @@
-import matplotlib.pyplot as plt
+#import matplotlib.pyplot as plt
 import networkx as nx
 from model.model import Model
 
@@ -9,12 +9,12 @@ my_model = Model()
 # PER DEBUG DEL MODEL E DELLA COSTRUZIONE DEL GRAFO
 # ATTENZIONE, build_graph() RESTITUISCE UN Graph
 
-"""
+
 my_model.load_all_artists()
 my_model.load_artists_with_min_albums(5)
-G = my_model.build_graph()
+G = my_model.build_graph(5)
 print(G)
-"""
+
 
 # DE-COMMENTARE E ADATTARE I NOMI DELLE VARIABILI
 # PER DEBUG SUL GRAFO, AD ESEMPIO, PER
